@@ -81,6 +81,37 @@ export interface StockAlert {
   safetyStock: number;
   suggestedReplenish: number;
   createdAt: Date;
+  suggestedFromStoreId?: string;
+  suggestedFromStoreName?: string;
+  availableStock?: number;
+}
+
+export interface TransferItemApproval {
+  productId: string;
+  approved: boolean;
+  reason?: string;
+  currentStock?: number;
+  requestedQuantity?: number;
+}
+
+export interface ImportError {
+  row: number;
+  field: string;
+  message: string;
+}
+
+export interface ProductImportRow {
+  name: string;
+  barcode: string;
+  spec: string;
+  price: number;
+  safetyStock: number;
+}
+
+export interface SaleImportRow {
+  productBarcode: string;
+  quantity: number;
+  unitPrice?: number;
 }
 
 export type InventoryStatus = 'normal' | 'warning' | 'out_of_stock';

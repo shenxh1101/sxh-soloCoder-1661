@@ -95,14 +95,7 @@ const AppRoutes = () => {
         },
         { path: 'inventory', element: <Inventory /> },
         { path: 'transfers', element: <Transfers /> },
-        {
-          path: 'sales',
-          element: (
-            <RouteGuard requiredRole="store">
-              <Sales />
-            </RouteGuard>
-          ),
-        },
+        { path: 'sales', element: <Sales /> },
         {
           path: 'reports',
           element: (

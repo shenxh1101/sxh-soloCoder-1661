@@ -53,6 +53,12 @@ const MainLayout = () => {
       onClick: () => navigate('/inventory')
     },
     {
+      key: '/sales',
+      icon: <ShoppingCart size={20} />,
+      label: '销售管理',
+      onClick: () => navigate('/sales')
+    },
+    {
       key: '/transfers',
       icon: <ArrowRightLeft size={20} />,
       label: '调拨管理',
